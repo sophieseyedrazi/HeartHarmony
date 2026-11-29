@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+.claude/
+.vscode/
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+*.xcresult
